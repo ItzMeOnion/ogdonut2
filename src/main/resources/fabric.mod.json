@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "og-donutsmp",
+  "version": "${version}",
+  "name": "OG DonutSMP",
+  "description": "Brings back the original Donut SMP look for tpa, payment and sidebar messages.",
+  "authors": ["Onxon"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.onxon.ogdonut.OgDonutClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
